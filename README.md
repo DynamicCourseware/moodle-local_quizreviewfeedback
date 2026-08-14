@@ -153,9 +153,26 @@ Existing quiz settings are preserved during the upgrade process.
 
 Official source repository:
 
-[DynamicCourseware/moodle-local_quizreviewfeedback](https://github.com/DynamicCourseware/moodle-local_quizreviewfeedback?utm_source=chatgpt.com)
+https://github.com/DynamicCourseware/moodle-local_quizreviewfeedback
 
-Release ZIP packages will be made available through the repository's **GitHub Releases**.
+### Moodle installation package
+
+To install the plugin in Moodle, download:
+
+**`quizreviewfeedback.zip`**
+
+This ZIP is the Moodle installation package and contains the plugin in the directory structure expected by Moodle.
+
+### Source code
+
+GitHub also provides automatically generated source archives:
+
+- **Source code (zip)**
+- **Source code (tar.gz)**
+
+These archives are generated automatically from the GitHub release tag and are intended primarily for accessing the source code.
+
+Release packages are available from the repository's **GitHub Releases**.
 
 ## Database
 
